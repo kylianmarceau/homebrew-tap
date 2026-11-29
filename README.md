@@ -21,9 +21,12 @@ brew upgrade --cask kylianmarceau/tap/merlin
 ```
 
 The upgrade quits a running Merlin first. Your browser profile and settings
-are kept. `brew uninstall --cask merlin` keeps them too; add `--zap` to
-remove Merlin's profile, configuration, workspaces and preferences as well. Homebrew does not upgrade it in
-the background; run the commands above when you want to update.
+are kept. Add `--zap` to `brew uninstall --cask merlin` to also remove the
+profile, configuration, workspaces and preferences.
+
+Merlin can install updates from Settings, so the app's version can be ahead
+of Homebrew's version record. For a one-time repair, follow
+[Merlin's manual update guide](https://github.com/kylianmarceau/merlin/blob/main/docs/RELEASE.md#repairing-an-update).
 
 If Merlin was installed by dragging it into Applications, quit it and use
 `brew install --cask --adopt kylianmarceau/tap/merlin` to let Homebrew manage
