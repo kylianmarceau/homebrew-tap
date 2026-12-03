@@ -1,6 +1,6 @@
 cask "merlin" do
-  version "0.5.31"
-  sha256 "bdd358b8d218fd151541b400caebf9da6308e6b6181bccfa1bc50a2ec4ee4f3a"
+  version "0.5.32"
+  sha256 "99c4158252799505f6abac57fc309d5125aa46c019fac5b1932530b2a7700c5b"
 
   url "https://github.com/kylianmarceau/merlin/releases/download/v#{version}/Merlin-#{version}-arm64.dmg"
   name "Merlin"
